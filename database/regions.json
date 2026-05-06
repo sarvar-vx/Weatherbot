@@ -1,0 +1,16 @@
+[
+    {"name": "Toshkent shahri", "callback_data": "tashkent_city", "api_name": "Tashkent"},
+    {"name": "Toshkent viloyati", "callback_data": "tashkent_region", "api_name": "Tashkent"},
+    {"name": "Andijon", "callback_data": "andijan", "api_name": "Andijan"},
+    {"name": "Farg'ona", "callback_data": "fergana", "api_name": "Fergana"},
+    {"name": "Namangan", "callback_data": "namangan", "api_name": "Namangan"},
+    {"name": "Samarqand", "callback_data": "samarkand", "api_name": "Samarkand"},
+    {"name": "Buxoro", "callback_data": "bukhara", "api_name": "Bukhara"},
+    {"name": "Navoiy", "callback_data": "navoi", "api_name": "Navoi"},
+    {"name": "Qashqadaryo", "callback_data": "kashkadarya", "api_name": "Qarshi"},
+    {"name": "Surxondaryo", "callback_data": "surkhandarya", "api_name": "Termez"},
+    {"name": "Jizzax", "callback_data": "jizzakh", "api_name": "Jizzakh"},
+    {"name": "Sirdaryo", "callback_data": "sirdarya", "api_name": "Guliston"},
+    {"name": "Xorazm", "callback_data": "khorezm", "api_name": "Urgench"},
+    {"name": "Qoraqalpog'iston", "callback_data": "karakalpakstan", "api_name": "Nukus"}
+]
